@@ -1,0 +1,78 @@
+import { profileSchema, type Profile } from "@/lib/schemas";
+
+export const founderProfile: Profile = profileSchema.parse({
+  username: "khonsugod",
+  displayName: "KhonsuGod",
+  links: [{ label: "GitHub", href: "https://github.com/KhonsuGod" }],
+  projects: [
+    {
+      slug: "trivent-website",
+      title: "TRIVENT Business Solutions",
+      category: "Web App",
+      stack: ["TypeScript"],
+      cover: "/projects/trivent-portfolio-cover.webp",
+      coverWidth: 1920,
+      coverHeight: 1080,
+      repoUrl: "https://github.com/KhonsuGod/trivent-website",
+      liveUrl: "https://trivent-web-alpha.vercel.app",
+    },
+    {
+      slug: "khonsu-socials",
+      title: "Khonsu Socials",
+      category: "Web App",
+      stack: ["JavaScript"],
+      cover: "/projects/khonsu-socials-digital-showcase.webp",
+      coverWidth: 1672,
+      coverHeight: 941,
+      repoUrl: "https://github.com/KhonsuGod/khonsu-socials",
+      liveUrl: "https://khonsu-socials-web.vercel.app",
+    },
+    {
+      slug: "zazouim-bug-hunter",
+      title: "ZAZOUIM Bug Hunter",
+      description:
+        "Local-first Windows desktop workstation for authorized security research.",
+      category: "Desktop",
+      stack: ["Python"],
+      cover: "/projects/neon-moon-bug-hunter-workstation.webp",
+      coverWidth: 1672,
+      coverHeight: 941,
+      repoUrl: "https://github.com/KhonsuGod/zazouim-bug-hunter",
+    },
+    {
+      slug: "hid-fingerprint-approval",
+      title: "HID Fingerprint Approval",
+      description:
+        "Desktop fingerprint approval application built with Electron, PHP, and HID DigitalPersona integration.",
+      category: "Desktop",
+      stack: ["Electron", "PHP"],
+      cover: "/projects/hid-fingerprint-approval-system.webp",
+      coverWidth: 1672,
+      coverHeight: 941,
+      repoUrl: "https://github.com/KhonsuGod/HID-Fingerprint-Approval",
+    },
+    {
+      slug: "zazouim-osint",
+      title: "ZAZOUIM OSINT",
+      description:
+        "Kali Linux-inspired local dataset viewer for ethical OSINT education.",
+      category: "Desktop",
+      stack: ["Python", "PySide6"],
+      cover: "/projects/zazouim-osint-neon-moon-intelligence.webp",
+      coverWidth: 1672,
+      coverHeight: 941,
+      repoUrl: "https://github.com/KhonsuGod/zazouim-OSINT",
+    },
+    {
+      slug: "erlin-minasih-portfolio",
+      title: "Erlin Minasih Portfolio",
+      category: "Portfolio",
+      stack: ["HTML"],
+      cover: "/projects/erlin-minasih-portfolio-showcase.webp",
+      coverWidth: 1672,
+      coverHeight: 941,
+      repoUrl: "https://github.com/KhonsuGod/erlin-minasih-portfolio",
+      liveUrl: "https://erlin-minasih-portfolio.vercel.app",
+    },
+  ],
+});
