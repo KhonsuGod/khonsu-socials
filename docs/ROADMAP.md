@@ -5,7 +5,7 @@ One phase per verified increment. No monolithic drops.
 | Phase | Scope | Status |
 |---|---|---|
 | 0 — Workspace audit | Asset inventory, docs skeleton, decision register, git init | done 2026-12-11 |
-| 1 — Founder vertical slice | Next.js skeleton, design tokens, founder public page, build verified | in progress |
+| 1 — Founder vertical slice | Next.js skeleton, design tokens, founder public page, build verified | skeleton + page shipped; fonts, motion, founder photo, visual check pending |
 | 2 — Theme engine | Theme registry and resolver, section registry, motion presets, Editorial theme | pending |
 | 3 — Creator Studio | Quick / Studio / Advanced (constrained) modes, live preview | pending |
 | 4 — Backend | Supabase auth, RLS, storage, draft/publish snapshots — needs approval | pending |
