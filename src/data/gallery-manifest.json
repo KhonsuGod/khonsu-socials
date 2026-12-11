@@ -1,0 +1,74 @@
+[
+  {
+    "id": "gallery-1",
+    "src": "/gallery/01-8189d7c1-29ce-41ba-a63b-370aeaaed55b.webp",
+    "width": 1024,
+    "height": 1024,
+    "bytes": 80882,
+    "sourceFile": "8189d7c1-29ce-41ba-a63b-370aeaaed55b.webp"
+  },
+  {
+    "id": "gallery-2",
+    "src": "/gallery/02-f7b78348-e846-4fba-b0fe-ac9a3d97ef3a-snapseedcopy.webp",
+    "width": 1024,
+    "height": 1536,
+    "bytes": 135306,
+    "sourceFile": "F7B78348-E846-4FBA-B0FE-AC9A3D97EF3A_SnapseedCopy.webp"
+  },
+  {
+    "id": "gallery-3",
+    "src": "/gallery/03-img-4693.webp",
+    "width": 1500,
+    "height": 2000,
+    "bytes": 127346,
+    "sourceFile": "IMG_4693.webp"
+  },
+  {
+    "id": "gallery-4",
+    "src": "/gallery/04-img-5589.webp",
+    "width": 1024,
+    "height": 1536,
+    "bytes": 56514,
+    "sourceFile": "IMG_5589.webp"
+  },
+  {
+    "id": "gallery-5",
+    "src": "/gallery/05-img-9524.webp",
+    "width": 720,
+    "height": 960,
+    "bytes": 75706,
+    "sourceFile": "IMG_9524.webp"
+  },
+  {
+    "id": "gallery-6",
+    "src": "/gallery/06-img-9857.webp",
+    "width": 736,
+    "height": 736,
+    "bytes": 28932,
+    "sourceFile": "IMG_9857.webp"
+  },
+  {
+    "id": "gallery-7",
+    "src": "/gallery/07-phonto.webp",
+    "width": 1024,
+    "height": 1536,
+    "bytes": 78108,
+    "sourceFile": "phonto.webp"
+  },
+  {
+    "id": "gallery-8",
+    "src": "/gallery/08-quality-restoration-20250407202351023.webp",
+    "width": 1518,
+    "height": 2000,
+    "bytes": 151230,
+    "sourceFile": "quality_restoration_20250407202351023.webp"
+  },
+  {
+    "id": "gallery-9",
+    "src": "/gallery/09-quality-restoration-20250524213821209.webp",
+    "width": 1493,
+    "height": 2000,
+    "bytes": 238432,
+    "sourceFile": "quality_restoration_20250524213821209.webp"
+  }
+]
