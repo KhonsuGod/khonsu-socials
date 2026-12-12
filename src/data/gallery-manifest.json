@@ -1,74 +1,210 @@
 [
   {
-    "id": "gallery-1",
-    "src": "/gallery/01-8189d7c1-29ce-41ba-a63b-370aeaaed55b.webp",
-    "width": 1024,
-    "height": 1024,
-    "bytes": 80882,
-    "sourceFile": "8189d7c1-29ce-41ba-a63b-370aeaaed55b.webp"
+    "id": "ig-1",
+    "src": "/gallery/ig-01.webp",
+    "width": 1170,
+    "height": 1339,
+    "bytes": 49904,
+    "sourceFile": "assets\\images\\portfolio\\instagram\\ig-01.jpg"
   },
   {
-    "id": "gallery-2",
-    "src": "/gallery/02-f7b78348-e846-4fba-b0fe-ac9a3d97ef3a-snapseedcopy.webp",
-    "width": 1024,
-    "height": 1536,
-    "bytes": 135306,
-    "sourceFile": "F7B78348-E846-4FBA-B0FE-AC9A3D97EF3A_SnapseedCopy.webp"
+    "id": "ig-2",
+    "src": "/gallery/ig-02.webp",
+    "width": 1170,
+    "height": 1411,
+    "bytes": 52362,
+    "sourceFile": "assets\\images\\portfolio\\instagram\\ig-02.jpg"
   },
   {
-    "id": "gallery-3",
-    "src": "/gallery/03-img-4693.webp",
-    "width": 1500,
-    "height": 2000,
-    "bytes": 127346,
-    "sourceFile": "IMG_4693.webp"
+    "id": "ig-3",
+    "src": "/gallery/ig-03.webp",
+    "width": 1170,
+    "height": 1071,
+    "bytes": 52616,
+    "sourceFile": "assets\\images\\portfolio\\instagram\\ig-03.jpg"
   },
   {
-    "id": "gallery-4",
-    "src": "/gallery/04-img-5589.webp",
-    "width": 1024,
-    "height": 1536,
-    "bytes": 56514,
-    "sourceFile": "IMG_5589.webp"
+    "id": "ig-4",
+    "src": "/gallery/ig-04.webp",
+    "width": 1160,
+    "height": 1600,
+    "bytes": 91502,
+    "sourceFile": "assets\\images\\portfolio\\instagram\\ig-04.jpg"
   },
   {
-    "id": "gallery-5",
-    "src": "/gallery/05-img-9524.webp",
-    "width": 720,
-    "height": 960,
-    "bytes": 75706,
-    "sourceFile": "IMG_9524.webp"
+    "id": "ig-5",
+    "src": "/gallery/ig-05.webp",
+    "width": 1170,
+    "height": 1273,
+    "bytes": 52668,
+    "sourceFile": "assets\\images\\portfolio\\instagram\\ig-05.jpg"
   },
   {
-    "id": "gallery-6",
-    "src": "/gallery/06-img-9857.webp",
-    "width": 736,
-    "height": 736,
-    "bytes": 28932,
-    "sourceFile": "IMG_9857.webp"
+    "id": "ig-6",
+    "src": "/gallery/ig-06.webp",
+    "width": 1170,
+    "height": 1273,
+    "bytes": 51428,
+    "sourceFile": "assets\\images\\portfolio\\instagram\\ig-06.jpg"
   },
   {
-    "id": "gallery-7",
-    "src": "/gallery/07-phonto.webp",
-    "width": 1024,
-    "height": 1536,
-    "bytes": 78108,
-    "sourceFile": "phonto.webp"
+    "id": "ig-7",
+    "src": "/gallery/ig-07.webp",
+    "width": 1170,
+    "height": 1449,
+    "bytes": 91358,
+    "sourceFile": "assets\\images\\portfolio\\instagram\\ig-07.jpg"
   },
   {
-    "id": "gallery-8",
-    "src": "/gallery/08-quality-restoration-20250407202351023.webp",
-    "width": 1518,
-    "height": 2000,
-    "bytes": 151230,
-    "sourceFile": "quality_restoration_20250407202351023.webp"
+    "id": "ig-8",
+    "src": "/gallery/ig-08.webp",
+    "width": 1170,
+    "height": 1369,
+    "bytes": 64734,
+    "sourceFile": "assets\\images\\portfolio\\instagram\\ig-08.jpg"
   },
   {
-    "id": "gallery-9",
-    "src": "/gallery/09-quality-restoration-20250524213821209.webp",
-    "width": 1493,
-    "height": 2000,
-    "bytes": 238432,
-    "sourceFile": "quality_restoration_20250524213821209.webp"
+    "id": "ig-9",
+    "src": "/gallery/ig-09.webp",
+    "width": 1170,
+    "height": 1381,
+    "bytes": 46734,
+    "sourceFile": "assets\\images\\portfolio\\instagram\\ig-09.jpg"
+  },
+  {
+    "id": "shopee-1",
+    "src": "/gallery/shopee-01.webp",
+    "width": 585,
+    "height": 1266,
+    "bytes": 94372,
+    "sourceFile": "assets\\images\\portfolio\\shopee\\sh-01.jpg"
+  },
+  {
+    "id": "shopee-2",
+    "src": "/gallery/shopee-02.webp",
+    "width": 585,
+    "height": 1266,
+    "bytes": 94372,
+    "sourceFile": "assets\\images\\portfolio\\shopee\\sh-02.jpg"
+  },
+  {
+    "id": "shopee-3",
+    "src": "/gallery/shopee-03.webp",
+    "width": 585,
+    "height": 1266,
+    "bytes": 97368,
+    "sourceFile": "assets\\images\\portfolio\\shopee\\sh-03.jpg"
+  },
+  {
+    "id": "shopee-4",
+    "src": "/gallery/shopee-04.webp",
+    "width": 585,
+    "height": 1266,
+    "bytes": 97368,
+    "sourceFile": "assets\\images\\portfolio\\shopee\\sh-04.jpg"
+  },
+  {
+    "id": "shopee-5",
+    "src": "/gallery/shopee-05.webp",
+    "width": 585,
+    "height": 1266,
+    "bytes": 60844,
+    "sourceFile": "assets\\images\\portfolio\\shopee\\sh-05.jpg"
+  },
+  {
+    "id": "shopee-6",
+    "src": "/gallery/shopee-06.webp",
+    "width": 585,
+    "height": 1266,
+    "bytes": 42160,
+    "sourceFile": "assets\\images\\portfolio\\shopee\\sh-06.jpg"
+  },
+  {
+    "id": "tiktok-1",
+    "src": "/gallery/tiktok-01.webp",
+    "width": 585,
+    "height": 1266,
+    "bytes": 70120,
+    "sourceFile": "assets\\images\\portfolio\\tiktok\\tt-01.jpg"
+  },
+  {
+    "id": "tiktok-2",
+    "src": "/gallery/tiktok-02.webp",
+    "width": 585,
+    "height": 1266,
+    "bytes": 23716,
+    "sourceFile": "assets\\images\\portfolio\\tiktok\\tt-02.jpg"
+  },
+  {
+    "id": "tiktok-3",
+    "src": "/gallery/tiktok-03.webp",
+    "width": 585,
+    "height": 1266,
+    "bytes": 69680,
+    "sourceFile": "assets\\images\\portfolio\\tiktok\\tt-03.jpg"
+  },
+  {
+    "id": "tiktok-4",
+    "src": "/gallery/tiktok-04.webp",
+    "width": 585,
+    "height": 1266,
+    "bytes": 38434,
+    "sourceFile": "assets\\images\\portfolio\\tiktok\\tt-04.jpg"
+  },
+  {
+    "id": "tiktok-5",
+    "src": "/gallery/tiktok-05.webp",
+    "width": 585,
+    "height": 1266,
+    "bytes": 38434,
+    "sourceFile": "assets\\images\\portfolio\\tiktok\\tt-05.jpg"
+  },
+  {
+    "id": "tiktok-6",
+    "src": "/gallery/tiktok-06.webp",
+    "width": 585,
+    "height": 1266,
+    "bytes": 61222,
+    "sourceFile": "assets\\images\\portfolio\\tiktok\\tt-06.jpg"
+  },
+  {
+    "id": "tiktok-7",
+    "src": "/gallery/tiktok-07.webp",
+    "width": 585,
+    "height": 1266,
+    "bytes": 65870,
+    "sourceFile": "assets\\images\\portfolio\\tiktok\\tt-07.jpg"
+  },
+  {
+    "id": "tiktok-8",
+    "src": "/gallery/tiktok-08.webp",
+    "width": 585,
+    "height": 1266,
+    "bytes": 93934,
+    "sourceFile": "assets\\images\\portfolio\\tiktok\\tt-08.jpg"
+  },
+  {
+    "id": "tiktok-9",
+    "src": "/gallery/tiktok-09.webp",
+    "width": 585,
+    "height": 1266,
+    "bytes": 79780,
+    "sourceFile": "assets\\images\\portfolio\\tiktok\\tt-09.jpg"
+  },
+  {
+    "id": "tiktok-10",
+    "src": "/gallery/tiktok-10.webp",
+    "width": 585,
+    "height": 1266,
+    "bytes": 30566,
+    "sourceFile": "assets\\images\\portfolio\\tiktok\\tt-10.jpg"
+  },
+  {
+    "id": "tiktok-11",
+    "src": "/gallery/tiktok-11.webp",
+    "width": 585,
+    "height": 1266,
+    "bytes": 60528,
+    "sourceFile": "assets\\images\\portfolio\\tiktok\\tt-11.jpg"
   }
 ]
