@@ -52,11 +52,12 @@ the assertion if links are removed later.
 
 - No visual render review yet — the page is built from the spec's Lunar
   palette but has not been seen by anyone.
-- External-links grep row removed: the earlier "`github.com/KhonsuGod`,
-  `TRIVENT` found in markup" result could not be reproduced and is not
-  trusted as evidence. Link hrefs still need a verified check.
+- External-link hrefs are now verified in a real browser render (e2e:
+  `https://` scheme + `rel` contains `noopener`); the earlier grep-based
+  "`github.com/KhonsuGod`, `TRIVENT` found in markup" result could not be
+  reproduced and was removed as untrusted evidence.
 - Reduced motion / `prefers-reduced-motion` behaviour is CSS-only so far and
   has no automated e2e assertion yet.
-- No tests for schema validation, reserved usernames, or URL schemes yet.
+- No tests for custom 404 body content; only the 404 status is asserted.
 - Founder avatar absent (D-009); biography empty by design, so the section
   is hidden.
