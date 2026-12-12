@@ -20,6 +20,7 @@ Open http://localhost:3000/khonsugod
 | `npm run build` | Production build |
 | `npm run typecheck` | TypeScript, strict |
 | `npm start` | Serve the production build |
+| `npm run e2e` | Playwright e2e (builds are served via `webServer`) |
 
 ## Documentation
 

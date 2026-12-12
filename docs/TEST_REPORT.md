@@ -21,12 +21,32 @@ Conditions: Windows 10, Git Bash, Node v24.22.1, npm 11.19.1. 2026-12-11.
 | 10 | Contrast measurement | scripted ratio | not run | tokens target 4.5:1; unmeasured |
 | 11 | Lighthouse lab | pending tooling | not run | — |
 | 13 | Unit tests (Vitest) | not installed yet | not run | Phase 2+ |
-| 14 | E2E (Playwright) | not installed yet | not run | Phase 6 |
+| 14 | E2E (Playwright, chromium) | `npx playwright test e2e` | pass | 8/8 passed in 12.2 s — see E2E results below |
+
+| Playwright | 1.66.0 | chromium-1259 |
+| Zod | 3.25.76 | |
 
 ## Versions resolved by install
 
 next 15.5.29 · react 19.3.1 · zod 3.25.76 · tailwindcss 4.3.5 ·
 typescript 5.9.3
+
+## E2E results (Playwright 1.66.0, chromium-1259, 2026-12-11)
+
+| Test | Result | Duration |
+|---|---|---|
+| `/khonsugod` renders `<h1>KhonsuGod</h1>` | pass | 1.8 s |
+| `/galeri` renders 200 with ≥1 visible img | pass | 1.9 s |
+| `/khonsugod` has exactly one `h1` | pass | 700 ms |
+| `/galeri` images all carry `alt` | pass | 1.0 s |
+| `/` redirects (307, no follow) | pass | 149 ms |
+| `/khonsugod` heading order starts at `h1` | pass | 1.3 s |
+| `/admin` is 404 | pass | 1.4 s |
+| `/khonsugod` external links: `https://` href + `rel` contains `noopener` | pass | 1.1 s |
+
+The last test closes the earlier gap: external link hrefs are now verified in
+a real browser render, not grepped from HTML. `count === 0` skips (not fakes)
+the assertion if links are removed later.
 
 ## Known gaps
 
@@ -35,7 +55,8 @@ typescript 5.9.3
 - External-links grep row removed: the earlier "`github.com/KhonsuGod`,
   `TRIVENT` found in markup" result could not be reproduced and is not
   trusted as evidence. Link hrefs still need a verified check.
-- No reduced-motion runtime test, only the CSS fallback exists.
+- Reduced motion / `prefers-reduced-motion` behaviour is CSS-only so far and
+  has no automated e2e assertion yet.
 - No tests for schema validation, reserved usernames, or URL schemes yet.
 - Founder avatar absent (D-009); biography empty by design, so the section
   is hidden.
