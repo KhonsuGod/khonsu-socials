@@ -99,9 +99,7 @@ export function FolderDeck({
 
   return (
     <div
-      className={`group/folder relative transition-colors duration-300 open:border-lunar/60 ${
-        open ? "border-lunar/60" : "border-graphite"
-      } border bg-graphite/20`}
+      className="group/folder relative bg-graphite/15 transition-colors duration-300"
     >
       <button
         type="button"
@@ -135,13 +133,19 @@ export function FolderDeck({
         style={{ height: open ? "auto" : 0 }}
       >
         <div className="px-4 pb-4">
-          {/* isi folder: kartu-kartu yang memekar */}
-          <div className="relative mb-4 flex items-end justify-center pt-2">
-            <figure
+          {/* isi folder: cetakan yang memekar seperti dokumen */}
+          <div className="relative mb-5 flex items-end justify-center pt-3">
+            <span
               data-fan
-              className="relative z-20 w-full will-change-transform"
-              style={{ transform: "translateY(0px) rotate(0deg)" }}
-            >
+              aria-hidden="true"
+              className="pointer-events-none absolute left-6 top-6 z-0 h-full w-[calc(100%-3rem)] bg-paper/15"
+            />
+            <span
+              data-fan
+              aria-hidden="true"
+              className="pointer-events-none absolute left-3 top-3 z-10 h-full w-[calc(100%-1.5rem)] bg-paper/25"
+            />
+            <figure data-fan className="print relative z-20 w-full will-change-transform">
               <img
                 src={cover}
                 alt={`${title} — ${category}`}
@@ -149,19 +153,8 @@ export function FolderDeck({
                 height={coverHeight}
                 loading="lazy"
                 decoding="async"
-                className="h-auto w-full border border-graphite object-cover"
               />
             </figure>
-            <span
-              data-fan
-              aria-hidden="true"
-              className="pointer-events-none absolute left-4 top-4 z-10 h-full w-[calc(100%-2rem)] border border-graphite/60 bg-graphite/40"
-            />
-            <span
-              data-fan
-              aria-hidden="true"
-              className="pointer-events-none absolute left-8 top-8 z-0 h-full w-[calc(100%-4rem)] border border-graphite/30 bg-graphite/20"
-            />
           </div>
 
           <div ref={bodyRef} style={{ opacity: 0 }}>

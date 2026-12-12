@@ -24,7 +24,71 @@ body {
   overflow-x: clip;
 }
 
-/* Avatar mengambang pelan — seperti lencana yang melayang */
+/* ---------- Dokumen / print fisik ---------- */
+/* Foto disajikan seperti cetakan di atas kertas, bukan kartu berbingkai. */
+
+.print {
+  background: var(--color-paper);
+  padding: 10px 10px 34px;
+  box-shadow:
+    0 1px 1px rgb(0 0 0 / 0.28),
+    0 18px 36px -12px rgb(0 0 0 / 0.55);
+  transform: rotate(var(--tilt, 0deg));
+  transition:
+    transform 360ms cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 360ms ease;
+  will-change: transform;
+}
+
+.print img {
+  display: block;
+  width: 100%;
+  height: auto;
+  filter: saturate(0.96) contrast(1.02);
+}
+
+.print:hover {
+  transform: rotate(0deg) translateY(-6px) scale(1.012);
+  box-shadow:
+    0 2px 2px rgb(0 0 0 / 0.3),
+    0 28px 50px -14px rgb(0 0 0 / 0.65);
+}
+
+/* ---------- Galeri: dokumen berserakan di meja ---------- */
+
+.desk {
+  position: relative;
+  column-gap: 28px;
+  column-count: 1;
+}
+
+@media (min-width: 640px) {
+  .desk {
+    column-count: 2;
+  }
+}
+
+@media (min-width: 1024px) {
+  .desk {
+    column-count: 3;
+  }
+}
+
+.desk-item {
+  break-inside: avoid;
+  margin-bottom: 28px;
+  --tilt: 0deg;
+}
+
+.desk-item:nth-child(6n + 1) { --tilt: -1.4deg; }
+.desk-item:nth-child(6n + 2) { --tilt: 1.1deg; }
+.desk-item:nth-child(6n + 3) { --tilt: -0.7deg; }
+.desk-item:nth-child(6n + 4) { --tilt: 1.5deg; }
+.desk-item:nth-child(6n + 5) { --tilt: -1.1deg; }
+.desk-item:nth-child(6n + 6) { --tilt: 0.6deg; }
+
+/* ---------- Avatar & tombol ---------- */
+
 @keyframes avatar-float {
   0%,
   100% {
@@ -39,7 +103,6 @@ body {
   animation: avatar-float 6s ease-in-out infinite;
 }
 
-/* Tombol sosial masuk berurutan */
 @keyframes link-in {
   from {
     opacity: 0;
@@ -65,6 +128,12 @@ body {
     animation: none !important;
     opacity: 1;
     transform: none;
+  }
+
+  .print,
+  .print:hover {
+    transform: none;
+    transition: none;
   }
 
   *,
