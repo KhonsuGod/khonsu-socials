@@ -1,0 +1,11 @@
+original-site/
+foto-sendiri-art-sendiri/
+cover-project/
+lhci-results/
+.lighthouseci/
+test-results/
+docs/
+e2e/
+tests/
+scripts/
+*.md
