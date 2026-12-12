@@ -3,7 +3,7 @@ import { profileSchema, type Profile } from "@/lib/schemas";
 export const founderProfile: Profile = profileSchema.parse({
   username: "khonsugod",
   displayName: "KhonsuGod",
-  biography: "Membangun halaman, alat, dan hal-hal kecil di internet.",
+  biography: "Building sites and tools on the internet. Mostly for the hell of it.",
   links: [
     { label: "GitHub", href: "https://github.com/KhonsuGod" },
     { label: "Instagram", href: "https://www.instagram.com/khonsu_elamun" },

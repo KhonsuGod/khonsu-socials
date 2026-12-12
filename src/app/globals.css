@@ -87,6 +87,26 @@ body {
 .desk-item:nth-child(6n + 5) { --tilt: -1.1deg; }
 .desk-item:nth-child(6n + 6) { --tilt: 0.6deg; }
 
+/* Karya: dokumen dengan keterangan tercetak, dua lajur */
+.desk--works {
+  column-gap: 24px;
+  column-count: 1;
+}
+
+@media (min-width: 640px) {
+  .desk--works {
+    column-count: 2;
+  }
+}
+
+.desk--works .desk-item {
+  margin-bottom: 24px;
+}
+
+.print--doc {
+  padding-bottom: 14px;
+}
+
 /* ---------- Avatar & tombol ---------- */
 
 @keyframes avatar-float {

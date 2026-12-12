@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { FolderDeck } from "@/components/folder-deck";
 import { ScrollReveal } from "@/components/scroll-reveal";
 import {
   GitHubIcon,
@@ -104,43 +103,75 @@ export default async function CreatorPage({
         })}
       </nav>
 
-      {/* Karya — folder yang memekar */}
+      {/* the stash — dokumen berserakan, sama seperti galeri */}
       {founderProfile.projects.length > 0 ? (
         <ScrollReveal>
-          <section aria-labelledby="works-heading" className="mt-20 flex flex-col gap-6">
+          <section aria-labelledby="stash-heading" className="mt-24">
             <div className="flex items-baseline justify-between gap-4">
-              <h2 id="works-heading" className="font-display text-3xl">
-                Karya
+              <h2 id="stash-heading" className="font-display text-3xl">
+                the stash
               </h2>
               <Link
                 href="/galeri"
                 className="text-sm text-ash underline-offset-4 transition-opacity hover:opacity-80 hover:underline motion-reduce:transition-none"
               >
-                Galeri
+                all photos
               </Link>
             </div>
 
-            <div className="flex flex-col gap-3">
+            <div className="desk desk--works mt-10">
               {founderProfile.projects.map((project, i) => (
-                <FolderDeck
-                  key={project.slug}
-                  index={i}
-                  title={project.title}
-                  category={project.category}
-                  description={project.description || undefined}
-                  cover={project.cover}
-                  coverWidth={project.coverWidth}
-                  coverHeight={project.coverHeight}
-                  repoUrl={project.repoUrl}
-                  liveUrl={project.liveUrl}
-                />
+                <ScrollReveal key={project.slug} delay={(i % 3) * 80}>
+                  <article className="desk-item print print--doc">
+                    <Image
+                      src={project.cover}
+                      alt={`${project.title} — ${project.category}`}
+                      width={project.coverWidth}
+                      height={project.coverHeight}
+                      sizes="(min-width: 640px) 288px, 100vw"
+                      loading="lazy"
+                      className="h-auto w-full"
+                    />
+                    <div className="pt-3 text-ink">
+                      <h3 className="font-display text-lg leading-snug">
+                        {project.title}
+                      </h3>
+                      <p className="text-[11px] text-ink/55">{project.category}</p>
+                      {project.description ? (
+                        <p className="mt-1 text-xs leading-relaxed text-ink/75">
+                          {project.description}
+                        </p>
+                      ) : null}
+                      <div className="mt-2 flex gap-3 text-xs">
+                        <a
+                          href={project.repoUrl}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="underline underline-offset-2 decoration-ink/30 transition-opacity hover:opacity-70 motion-reduce:transition-none"
+                        >
+                          repo
+                        </a>
+                        {project.liveUrl ? (
+                          <a
+                            href={project.liveUrl}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="underline underline-offset-2 decoration-ink/30 transition-opacity hover:opacity-70 motion-reduce:transition-none"
+                          >
+                            live
+                          </a>
+                        ) : null}
+                      </div>
+                    </div>
+                  </article>
+                </ScrollReveal>
               ))}
             </div>
           </section>
         </ScrollReveal>
       ) : null}
 
-      <footer className="mt-20 flex flex-col items-center gap-2 border-t border-graphite pt-6 text-center">
+      <footer className="mt-24 flex flex-col items-center gap-2 border-t border-graphite pt-6 text-center">
         <p className="text-xs text-ash">
           © {new Date().getFullYear()} {founderProfile.displayName}
         </p>
