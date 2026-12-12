@@ -28,14 +28,4 @@ test.describe("creator page content integrity", () => {
     }
   });
 
-  test("/galeri images use native dimensions (no layout shift)", async ({ page }) => {
-    await page.goto("/galeri");
-    const imgs = await page.locator("img").all();
-    for (const img of imgs) {
-      const w = await img.getAttribute("width");
-      const h = await img.getAttribute("height");
-      expect(w).not.toBeNull();
-      expect(h).not.toBeNull();
-    }
-  });
 });

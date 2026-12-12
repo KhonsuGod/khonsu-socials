@@ -20,7 +20,7 @@ export const founderProfile: Profile = profileSchema.parse({
       coverWidth: 1920,
       coverHeight: 1080,
       repoUrl: "https://github.com/KhonsuGod/trivent-website",
-      liveUrl: "https://trivent-web-alpha.vercel.app",
+      liveUrl: "https://www.triventbusiness.com/",
     },
     {
       slug: "khonsu-socials",
@@ -31,7 +31,7 @@ export const founderProfile: Profile = profileSchema.parse({
       coverWidth: 1672,
       coverHeight: 941,
       repoUrl: "https://github.com/KhonsuGod/khonsu-socials",
-      liveUrl: "https://khonsu-socials-web.vercel.app",
+      liveUrl: "https://www.khonsu-socials.web.id/",
     },
     {
       slug: "zazouim-bug-hunter",

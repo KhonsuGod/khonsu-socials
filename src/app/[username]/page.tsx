@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import Image from "next/image";
-import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ScrollReveal } from "@/components/scroll-reveal";
 import {
@@ -103,20 +102,14 @@ export default async function CreatorPage({
         })}
       </nav>
 
-      {/* the stash — dokumen berserakan, sama seperti galeri */}
+      {/* the stash — dokumen berserakan */}
       {founderProfile.projects.length > 0 ? (
         <ScrollReveal>
           <section aria-labelledby="stash-heading" className="mt-24">
-            <div className="flex items-baseline justify-between gap-4">
+            <div>
               <h2 id="stash-heading" className="font-display text-3xl">
                 the stash
               </h2>
-              <Link
-                href="/galeri"
-                className="text-sm text-ash underline-offset-4 transition-opacity hover:opacity-80 hover:underline motion-reduce:transition-none"
-              >
-                all photos
-              </Link>
             </div>
 
             <div className="desk desk--works mt-10">
@@ -147,7 +140,7 @@ export default async function CreatorPage({
                           href={project.repoUrl}
                           target="_blank"
                           rel="noopener noreferrer"
-                          className="underline underline-offset-2 decoration-ink/30 transition-opacity hover:opacity-70 motion-reduce:transition-none"
+                          className="inline-flex min-h-6 items-center underline underline-offset-2 decoration-ink/30 transition-opacity hover:opacity-70 motion-reduce:transition-none"
                         >
                           repo
                         </a>
@@ -156,7 +149,7 @@ export default async function CreatorPage({
                             href={project.liveUrl}
                             target="_blank"
                             rel="noopener noreferrer"
-                            className="underline underline-offset-2 decoration-ink/30 transition-opacity hover:opacity-70 motion-reduce:transition-none"
+                            className="inline-flex min-h-6 items-center underline underline-offset-2 decoration-ink/30 transition-opacity hover:opacity-70 motion-reduce:transition-none"
                           >
                             live
                           </a>

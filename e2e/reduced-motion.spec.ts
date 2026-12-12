@@ -77,13 +77,6 @@ test.describe("prefers-reduced-motion: reduce", () => {
     expect(Number(opacity)).toBeGreaterThan(0.9);
   });
 
-  test("/galeri content visible under reduced motion", async ({ page }) => {
-    await page.goto("/galeri");
-    const img = page.locator("img").first();
-    await expect(img).toBeVisible();
-    const opacity = await img.evaluate((el) => getComputedStyle(el).opacity);
-    expect(Number(opacity)).toBeGreaterThan(0.9);
-  });
 });
 
 test.describe("prefers-reduced-motion: no-preference (control group)", () => {

@@ -13,14 +13,6 @@ test.describe("responsive layout", () => {
       expect(overflow).toBeLessThanOrEqual(0);
     });
 
-    test(`no horizontal overflow at ${width}px on /galeri`, async ({ page }) => {
-      await page.setViewportSize({ width, height: 800 });
-      await page.goto("/galeri");
-      const overflow = await page.evaluate(
-        () => document.documentElement.scrollWidth - document.documentElement.clientWidth,
-      );
-      expect(overflow).toBeLessThanOrEqual(0);
-    });
   }
 
   test("tap targets on /khonsugod are at least 24px", async ({ page }) => {

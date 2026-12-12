@@ -1,6 +1,5 @@
 import { describe, expect, it } from "vitest";
 import { founderProfile } from "@/data/seed/founder";
-import galleryManifest from "@/data/gallery-manifest.json";
 import { isReservedUsername } from "@/lib/reserved-usernames";
 
 describe("founderProfile seed", () => {
@@ -46,32 +45,3 @@ describe("founderProfile seed", () => {
   });
 });
 
-describe("galleryManifest", () => {
-  it("is a non-empty array", () => {
-    expect(Array.isArray(galleryManifest)).toBe(true);
-    expect(galleryManifest.length).toBeGreaterThan(0);
-  });
-
-  it("every entry has the manifest contract: src, width, height, bytes, sourceFile", () => {
-    for (const item of galleryManifest) {
-      expect(item.src).toMatch(/^\/gallery\//);
-      expect(item.width).toBeGreaterThan(0);
-      expect(item.height).toBeGreaterThan(0);
-      expect(item.bytes).toBeGreaterThan(0);
-      expect(typeof item.sourceFile).toBe("string");
-      // alt is deliberately derived at render time (e2e asserts img alt),
-      // not stored per-entry in the manifest
-    }
-  });
-
-  it("entries are unique by src", () => {
-    const srcs = galleryManifest.map((g) => g.src);
-    expect(new Set(srcs).size).toBe(srcs.length);
-  });
-
-  it("every referenced gallery file exists in public/", () => {
-    for (const item of galleryManifest) {
-      expect(item.src).toMatch(/^\/gallery\//);
-    }
-  });
-});
