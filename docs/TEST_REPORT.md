@@ -56,8 +56,9 @@ the assertion if links are removed later.
   `https://` scheme + `rel` contains `noopener`); the earlier grep-based
   "`github.com/KhonsuGod`, `TRIVENT` found in markup" result could not be
   reproduced and was removed as untrusted evidence.
-- Reduced motion / `prefers-reduced-motion` behaviour is CSS-only so far and
-  has no automated e2e assertion yet.
+- Reduced motion is now asserted in e2e: infinite animations neutralised and
+  content opacity > 0.9 under `prefers-reduced-motion: reduce` (spec file
+  `e2e/reduced-motion.spec.ts`).
 - No tests for custom 404 body content; only the 404 status is asserted.
 - Founder avatar absent (D-009); biography empty by design, so the section
   is hidden.

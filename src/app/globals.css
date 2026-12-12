@@ -17,6 +17,18 @@
 
 html {
   scroll-behavior: smooth;
+  overflow-x: clip;
+}
+
+body {
+  overflow-x: clip;
+}
+
+/* tap targets: any text link gets a 24px-min hit area without shifting layout */
+a.transition-opacity {
+  display: inline-flex;
+  align-items: center;
+  min-height: 24px;
 }
 
 @media (prefers-reduced-motion: reduce) {

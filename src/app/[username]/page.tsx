@@ -62,6 +62,7 @@ export default async function CreatorPage({
                   height={project.coverHeight}
                   sizes="(min-width: 672px) 624px, 100vw"
                   priority={index === 0}
+                  loading={index === 0 ? undefined : "lazy"}
                   className="h-auto w-full border border-graphite object-cover"
                 />
                 <div className="flex flex-col gap-1">
