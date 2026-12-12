@@ -20,3 +20,4 @@ build/
 .vercel
 test-results/
 playwright-report/
+lhci-results/
