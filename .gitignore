@@ -21,3 +21,5 @@ build/
 test-results/
 playwright-report/
 lhci-results/
+
+.vercel

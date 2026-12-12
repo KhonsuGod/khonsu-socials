@@ -24,16 +24,29 @@ body {
   overflow-x: clip;
 }
 
-/* tap targets: any text link gets a 24px-min hit area without shifting layout */
-a.transition-opacity {
-  display: inline-flex;
-  align-items: center;
-  min-height: 24px;
+/* Folder terbuka — konten muncul dengan opacity + translate saja */
+.folder-body {
+  opacity: 0;
+  transform: translateY(6px);
+  transition:
+    opacity 200ms ease,
+    transform 200ms ease;
+}
+
+details[open] > .folder-body {
+  opacity: 1;
+  transform: translateY(0);
 }
 
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
+  }
+
+  .folder-body {
+    transition: none;
+    opacity: 1;
+    transform: none;
   }
 
   *,

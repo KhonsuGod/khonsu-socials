@@ -9,9 +9,7 @@ export default function GalleryPage() {
   return (
     <main className="mx-auto w-full max-w-5xl px-4 py-16 sm:px-6">
       <h1 className="font-display text-4xl sm:text-5xl">Galeri</h1>
-      <p className="mt-2 text-sm text-ash">
-        Foto dan karya pribadi — masonry CSS columns, tanpa JS di klien.
-      </p>
+      <p className="mt-2 text-sm text-ash">Foto dan karya pribadi.</p>
 
       <div className="mt-10 gap-4 [column-count:1] sm:[column-count:2] lg:[column-count:3]">
         {galleryManifest.map((item, index) => (

@@ -3,7 +3,13 @@ import { profileSchema, type Profile } from "@/lib/schemas";
 export const founderProfile: Profile = profileSchema.parse({
   username: "khonsugod",
   displayName: "KhonsuGod",
-  links: [{ label: "GitHub", href: "https://github.com/KhonsuGod" }],
+  biography: "Membangun halaman, alat, dan hal-hal kecil di internet.",
+  links: [
+    { label: "GitHub", href: "https://github.com/KhonsuGod" },
+    { label: "Instagram", href: "https://www.instagram.com/khonsu_elamun" },
+    { label: "TikTok", href: "https://www.tiktok.com/@khonsupwety" },
+    { label: "LinkedIn", href: "https://www.linkedin.com/in/den-yudavi" },
+  ],
   projects: [
     {
       slug: "trivent-website",
